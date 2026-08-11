@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mr. Asad ur Rahman Websites</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Floating 3D Particles Container -->
+  <div id="particles-js"></div>
+
+  <!-- Audio Controls -->
+  <div class="audio-control">
+    <button id="musicToggle" class="btn-music" onclick="toggleMusic()">🎵 Play Music</button>
+    <audio id="bgMusic" loop src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+  </div>
+
+  <!-- Header Banner -->
+  <header class="hero-banner">
+    <h1 class="logo-3d">Mr. Asad ur Rahman Websites</h1>
+    <p>Create & Share Beautiful Customized Wish Messages instantly!</p>
+  </header>
+
+  <!-- Dashboard Container -->
+  <main class="dashboard-container">
+    <div class="card-3d" onclick="openGenerator('birthday')">
+      <div class="card-content">
+        <span class="icon">🎂</span>
+        <h3>Birthday Wish Generator</h3>
+        <p>Generate animated birthday greetings with custom names.</p>
+        <button class="btn-3d">Create Wish</button>
+      </div>
+    </div>
+
+    <div class="card-3d" onclick="openGenerator('result')">
+      <div class="card-content">
+        <span class="icon">🎓</span>
+        <h3>Result Success Generator</h3>
+        <p>Celebrate exam, test, or degree achievements in style.</p>
+        <button class="btn-3d">Create Wish</button>
+      </div>
+    </div>
+
+    <div class="card-3d" onclick="openGenerator('love')">
+      <div class="card-content">
+        <span class="icon">💖</span>
+        <h3>Love & Romantic Wish Generator</h3>
+        <p>Express heartfelt love greetings for your special someone.</p>
+        <button class="btn-3d">Create Wish</button>
+      </div>
+    </div>
+
+    <div class="card-3d" onclick="openGenerator('custom')">
+      <div class="card-content">
+        <span class="icon">✨</span>
+        <h3>Special Greeting Generator</h3>
+        <p>Create custom "Jaan" & "Special Person" custom messages.</p>
+        <button class="btn-3d">Create Wish</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Generator Modal Box -->
+  <div id="wishModal" class="modal">
+    <div class="modal-content-3d">
+      <span class="close-btn" onclick="closeGenerator()">&times;</span>
+      <h2 id="modalTitle">Wish Generator</h2>
+      
+      <div class="form-group">
+        <label>Your Name / Sender Name:</label>
+        <input type="text" id="senderName" placeholder="e.g. Asad">
+      </div>
+
+      <div class="form-group">
+        <label>Receiver Name:</label>
+        <input type="text" id="receiverName" placeholder="e.g. Friend / Loved One">
+      </div>
+
+      <button class="btn-generate" onclick="generateWish()">Generate Message 🎉</button>
+
+      <div id="outputArea" class="output-box" style="display:none;">
+        <p id="generatedText"></p>
+        <button class="btn-copy" onclick="copyMessage()">Copy Message 📋</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Include Particles.js Library -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
